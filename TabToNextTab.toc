@@ -1,4 +1,4 @@
-## Interface: 120105, 120100, 50504, 20506, 11509
+## Interface: 120107, 50504, 20506, 11509
 ## Title: TabToNextTab
 ## Version: @project-version@
 ## Author: Xodiv-Nagrand
